@@ -1278,6 +1278,27 @@ PINS = [
                visual=vz_bubble('„Geben Sie mir die 12 Wörter, dann synchronisiere ich Ihre Wallet.“', 'Nachgestellt. Er bekam zwölf erfundene und rastete aus.'),
                points=['Fragt nach den 12 Wörtern', 'Drängt am Telefon'], marks='warn',
                cta='Speichern, bevor jemand deine Wörter will', size='xs', center=True)])),
+ # 30.11.2026 (Montag, Winterzeit): Lücke nach dem Metricool-Limit von 200 Beiträgen im November; falls Metricool ablehnt, auf den nächsten freien Tag (11.12.) verschieben. Kein Fall aus der Community (Lena läuft am 06.12. in p-108), eigene Fakten und belegte Quellen.
+ # Rotation nach p-116 (Karussell): Beispielsatz -> Balken. Farben nach p-116 (hell): schwarz -> hell.
+ # Neue Themen: Anruf der falschen Behörde mit Gebühr (BaFin, „Betrug mit dem Namen der BaFin“), Krypto und Alter (Bitkom Research 2025, Chartbericht).
+ dict(d='2026-11-30', t='11:13', board=B_BET, f='Beispielsatz (Sprechblase)', farbe='schwarz', bild='p-117',
+      titel='Krypto Betrug erkennen: „Hier spricht die BaFin“? 3 Warnsignale, wenn eine „Behörde“ Geld will',
+      text="""Krypto Betrug erkennen am Anruf der „Behörde“: Jemand meldet sich als BaFin oder Polizei. Dein Konto werde gesperrt, eine Gebühr bringe alles in Ordnung. Die echte BaFin schreibt selbst, sie kontaktiert keine Einzelpersonen, um Zahlungen zu fordern (Quelle: BaFin, „Betrug mit dem Namen der BaFin“, 06.03.2023). Eine Gebühr vor der Lösung kenne ich. Bei mir hieß sie Netzwerkgebühr, der Absender kam von Instagram. Ich hab gezahlt, die Auszahlung kam nie. Kostenloses Training über den Link.""",
+      alt='Krypto Betrug erkennen: nachgestellter Satz eines Anrufers im Namen der BaFin in einer Sprechblase, dazu drei Warnsignale.',
+      build=lambda: build_pin('p-117', [pin2('', '„Hier spricht die BaFin“? <em>3&nbsp;Warnsignale</em>',
+          visual=vz_bubble('„Hier spricht die BaFin. Ohne die Prüfgebühr sperren wir heute Ihr Konto.“', 'Nachgestellt. Die echte BaFin fordert von Privatpersonen kein Geld.'),
+          points=['Behörde ruft dich an', 'Gebühr am Telefon', 'Droht mit Sperre heute'],
+          marks='warn', cta='Speichern, bevor eine „Behörde“ anruft', size='sm')])),
+
+ dict(d='2026-11-30', t='20:36', board=B_ANF, f='Balken', farbe='hell', bild='p-118',
+      titel='Krypto für Anfänger: Zu alt? 26 % der 50- bis 64-Jährigen sind offen für Krypto (Bitkom), 3 Regeln',
+      text="""Krypto für Anfänger hat kein Alter. Wer in Deutschland Kryptowährungen gekauft hat oder sich das vorstellen kann: 31 % der 30- bis 49-Jährigen, 26 % der 50- bis 64-Jährigen, 17 % ab 65 (Quelle: Bitkom Research, 1.004 Befragte, Chartbericht September 2025). Mein Einstieg lief ohne Altersfrage, dafür ohne Verstehen: 70.000 $ gingen an eine Wallet-App, die echt aussah. Den Anbieter gab es als Handy-App nie. Verstehen hat kein Alter. Es kommt vor dem ersten Euro. Kostenloses Training über den Link.""",
+      alt='Krypto für Anfänger: drei Balken nach Alter, 31 %, 26 % und 17 % offen für Krypto (Bitkom), darunter drei Regeln.',
+      build=lambda: build_pin('p-118', [pin2('light', 'Zu alt für Krypto? Ab 50: <em>jeder Vierte</em> offen',
+          visual=vz_bars([('30 bis 49', '31 %', 100), ('50 bis 64', '26 %', 84), ('Ab 65', '17 %', 55)],
+                         'Gekauft oder offen dafür (Bitkom 2025).'),
+          points=['Alter ist kein Grund', 'Verstehen vor dem Kauf', 'Klein, mit festem Tag'],
+          cta='Speichern, falls dich das Alter bremst', size='xs')])),
 ]
 
 if __name__ == '__main__':
