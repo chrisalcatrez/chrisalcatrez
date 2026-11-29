@@ -247,7 +247,7 @@ Wer deine 12 Wörter will, will dein Geld.
 
 Hättest du bei „Geldwäscheregeln“ gezögert?"""),
 
- dict(thema='Coin ohne Entwicklerteam (Admin in der Telegram-Gruppe)', feld='Einstieg', var='These', frei_ab='2026-10-25', verwendet=None,
+ dict(thema='Coin ohne Entwicklerteam (Admin in der Telegram-Gruppe)', feld='Einstieg', var='These', frei_ab='2026-10-25', verwendet='05.12.2026',
       text="""Ein Entwicklerteam, das sich versteckt, hat einen Grund.
 
 Ich war Admin in der Telegram-Gruppe eines Coin-Projekts und hab nach dem Entwicklerteam gefragt. Antwort: keine. Viele Mitglieder, kein einziges Gesicht hinter dem Coin.
@@ -954,7 +954,7 @@ Ich lebe hier. Darum stehen alle Preise in Dollar, und Krypto ist Alltag.
 Bitcoin schwankt. Ein Bolívar fällt.
 
 Wie viel Prozent dürfte dein Geld im Jahr verlieren, bevor du es wechselst?"""),
- dict(thema='Venezuela: Bolívar verlor 2025 82,7 % gegen den Dollar (52 auf 301 Bolívar je Dollar, Quelle BCV laut EFE 31.12.2025); Schwankung gegen Entwertung', feld='Psychologie', var='These', frei_ab='2026-11-29', verwendet=None,
+ dict(thema='Venezuela: Bolívar verlor 2025 82,7 % gegen den Dollar (52 auf 301 Bolívar je Dollar, Quelle BCV laut EFE 31.12.2025); Schwankung gegen Entwertung', feld='Psychologie', var='These', frei_ab='2026-11-29', verwendet='06.12.2026',
       text="""Bitcoin hat rote Tage. Der Bolívar hatte 2025 ein rotes Jahr.
 
 Minus 82,7 % gegen den Dollar, von 52 auf 301 (Quelle: BCV laut EFE, 31.12.2025). Ich lebe in Venezuela, Preise stehen hier in Dollar.
@@ -974,7 +974,7 @@ Mich hat ein bekanntes Gesicht 5.000 $ gekostet, in einem Coin.
 Wer dir aus einem Video Geld verspricht, verdient an deinem Klick.
 
 Welchem Gesicht hast du zuletzt im Netz geglaubt?"""),
- dict(thema='Promi-Deepfake-Werbung für Trading-Plattformen (Datensatz 1.350 $ laut OCCRP/test.de 14.10.2025; „10.000 € pro Woche“, kein Impressum, Quelle Verbraucherzentrale Thüringen 09.07.2025; Rentner 251 € Start, 193.000 € am Bildschirm, Kredite 83.000 €, Quelle Verbraucherzentrale Sachsen-Anhalt 24.08.2026)', feld='Betrug', var='Story', frei_ab='2026-11-30', verwendet=None,
+ dict(thema='Promi-Deepfake-Werbung für Trading-Plattformen (Datensatz 1.350 $ laut OCCRP/test.de 14.10.2025; „10.000 € pro Woche“, kein Impressum, Quelle Verbraucherzentrale Thüringen 09.07.2025; Rentner 251 € Start, 193.000 € am Bildschirm, Kredite 83.000 €, Quelle Verbraucherzentrale Sachsen-Anhalt 24.08.2026)', feld='Betrug', var='Story', frei_ab='2026-11-30', verwendet='06.12.2026',
       text="""Ein Gesicht, dem ich vertraut hab, kostete mich 5.000 $.
 
 Kein Video, ein Coin. Ein bekanntes Gesicht warb dafür, ich kaufte. Die Macher verkauften auf einmal.
@@ -1139,7 +1139,7 @@ Die Tür zur Wallet öffnet meistens der Besitzer selbst.
 
 Woher kam der Download-Link deiner Wallet-App?"""),
 
- dict(thema='FAQ: Kann man Bitcoin hacken? (2025 rund 3,4 Mrd. $ gestohlen, rund 158.000 Fälle bei privaten Wallets, Quelle Chainalysis laut The Block 18.12.2025; gestohlen wird an Börse, App und Mensch)', feld='Sicherheit', var='Fall', frei_ab='2026-11-28', verwendet=None,
+ dict(thema='FAQ: Kann man Bitcoin hacken? (2025 rund 3,4 Mrd. $ gestohlen, rund 158.000 Fälle bei privaten Wallets, Quelle Chainalysis laut The Block 18.12.2025; gestohlen wird an Börse, App und Mensch)', feld='Sicherheit', var='Fall', frei_ab='2026-11-28', verwendet='05.12.2026',
       text="""3,4 Mrd. $ Krypto gestohlen 2025. Gehackt wurde Bitcoin dabei nie.
 
 FAQ: „Kann man Bitcoin hacken?“ Rund 3,4 Mrd. $ weg, rund 158.000 Fälle trafen private Wallets (Quelle: Chainalysis, laut The Block, 18.12.2025).
