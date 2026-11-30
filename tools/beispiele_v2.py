@@ -2831,6 +2831,45 @@ In welchem Kreis lag die letzte fremde Nachricht an dich? Schreib die Zahl in di
 Speichere dir das, bevor die nächste Nachricht kommt.''')
 
 
+# ---------- Beitrag 70: Frage an die Zielgruppe (Fall Lena: Hilfe in der Krypto-Gruppe, rund 1.000 €; eigene Bestätigungssuche) ----------
+POSTS['beitrag-70'] = dict(
+    date='2026-12-07', fmt='Frage an die Zielgruppe', topic='Hand aufs Herz: In einer Krypto-Gruppe schon mal öffentlich um Hilfe gebeten? (Fall Lena: falscher „Community Support“, rund 1.000 € aus zwei Wallets; eigene Bestätigungssuche)',
+    slides=[
+        s_question('FRAGE AN DICH', 'Hand aufs Herz', 'Hast du in einer Krypto-Gruppe schon mal öffentlich %s?' % A('um Hilfe gebeten'),
+                   'Ich fange an: Ja. Ich hab lange bei Fremden nach einem Ja gesucht.',
+                   'Schick das jemandem, der in Krypto-Gruppen um Hilfe fragt.',
+                   pre='Lena bat in einer Krypto-Gruppe um Hilfe. Die Antwort kostete rund 1.000 €.',
+                   src='Fall aus meiner Community, Name geändert.'),
+    ],
+    alts=['Hand aufs Herz: Lena bat in einer Krypto-Gruppe um Hilfe, die Antwort kostete rund 1.000 Euro. Hast du in einer Krypto-Gruppe schon mal öffentlich um Hilfe gebeten? Ich fange an: Ja. Ich hab lange bei Fremden nach einem Ja gesucht. Schick das jemandem, der in Krypto-Gruppen um Hilfe fragt. Fall aus meiner Community, Name geändert'],
+    caption='''In einer Krypto-Gruppe ist die schnellste Antwort auf deine Frage oft die teuerste.
+
+Lena (Name geändert) hat es erlebt. Sie hat der anonymen Veröffentlichung zugestimmt.
+
+So lief es:
+– Sie bat in einer Krypto-Gruppe um Hilfe.
+– Ein „Community Support“ meldete sich bei ihr.
+– Sie folgte seinen Anweisungen. Währenddessen wurde ihre Wallet leergeräumt.
+– In wenigen Wochen waren rund 1.000 € aus zwei Wallets weg.
+
+Ein Satz des falschen Supports: „Sie werden sicherlich Ihr gesamtes Geld zurückbekommen.“
+
+Lena hat den „Support“ blockiert und sich Hilfe vor Ort gesucht.
+
+Ich fange an: Ich hab früher lange bei anderen nach Bestätigung gesucht. In Gruppen, bei Fremden. Wer öffentlich fragt, zeigt allen, dass er unsicher ist. Betrüger lesen mit.
+
+Meine Regeln heute:
+– Wer sich nach meiner Frage privat meldet, bekommt keine Antwort.
+– Hilfe hole ich mir über die App oder Seite der Börse, die ich selbst öffne.
+– Meine 12 Wörter bekommt keiner, egal wie hilfsbereit er klingt.
+
+Keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin an einer Börse oder in einer eigenen Wallet hat, in Krypto-Gruppen unterwegs ist und sich vor Betrug schützen will.
+
+Hast du in einer Krypto-Gruppe schon mal öffentlich um Hilfe gebeten? Schreib Ja oder Nein in die Kommentare.
+
+Schick das jemandem, der in Krypto-Gruppen um Hilfe fragt.''')
+
+
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
     allpng = {}
