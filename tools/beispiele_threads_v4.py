@@ -1214,4 +1214,26 @@ FaceStealer: Im gefälschten Videocall läuft ein Video des echten Bekannten. De
 Ein Gesicht im Call ist ein Video, kein Mensch.
 
 Woran erkennst du im Call, dass der andere live ist?"""),
+
+ dict(thema='Pump and Dump in Telegram-Gruppen (438 Drahtzieher, rund 250 Mio. $ im Jahr, 3,2 Billionen $ künstliches Volumen, Forscher des University College London, Quelle TechRadar 02.04.2025)', feld='Betrug', var='These', frei_ab='2026-12-21', verwendet=None,
+      text="""438 Leute, 3,2 Billionen $ Handel. Echt war davon null.
+
+These: Ein Kaufsignal mit Uhrzeit ist ein Verkaufssignal für den Absender.
+
+Forscher des University College London zählten 438 Drahtzieher hinter den meisten Pump-and-Dump-Runden, rund 250 Mio. $ im Jahr, meist über Telegram (Quelle: TechRadar, 02.04.2025). Verkauft wird, sobald genug Käufer drin sind.
+
+Wer den Startschuss gibt, steht längst am Ziel.
+
+Hast du schon mal auf ein Signal mit Uhrzeit gekauft, und wie ging es aus?"""),
+
+ dict(thema='Pump and Dump in Telegram-Gruppen (438 Drahtzieher, rund 250 Mio. $ im Jahr, 3,2 Billionen $ künstliches Volumen, Forscher des University College London, Quelle TechRadar 02.04.2025)', feld='Einstieg', var='Story', frei_ab='2026-12-21', verwendet=None,
+      text="""Zwei Tage Thema im Chat. Mein Konto: ein Minus in echten Dollar.
+
+Mein Memecoin kam aus einem Chat. Alle redeten, alle kauften, ich auch. Was der Coin kann: keine Ahnung.
+
+Heute weiß ich, wie solche Runden laufen: 438 Drahtzieher stecken laut University College London hinter den meisten, rund 250 Mio. $ im Jahr (Quelle: TechRadar, 02.04.2025). Der Chat war die Verkaufsstelle.
+
+Ein Chat, in dem alle kaufen, braucht jemanden, der verkauft.
+
+Wer in deinem Chat hat den letzten Coin zuerst genannt?"""),
 ]
