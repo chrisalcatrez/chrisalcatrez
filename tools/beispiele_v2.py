@@ -2870,6 +2870,141 @@ Hast du in einer Krypto-Gruppe schon mal öffentlich um Hilfe gebeten? Schreib J
 Schick das jemandem, der in Krypto-Gruppen um Hilfe fragt.''')
 
 
+# ---------- Beitrag 71: Schritt-fuer-Schritt (Wallet-App: 70.000 $ an eine App, die echt aussah; 26 FakeWallet-Apps laut Kaspersky; 3 Schritte vor dem Download) ----------
+Q_FW = 'Quelle: Kaspersky, laut The Hacker News, April 2026'
+POSTS['beitrag-71'] = dict(
+    date='2026-12-08', fmt='Schritt-für-Schritt-Anleitung', topic='Wallet-App: 70.000 $ weg, weil eine App echt aussah; meine 3 Schritte vor jedem Download (26 gefälschte Wallet-Apps in Apples App Store laut Kaspersky)',
+    slides=[
+        s_hook('SCHRITT FÜR SCHRITT', '70.000 $ weg, weil eine App echt aussah. Seitdem lade ich eine Wallet-App nur nach %s' % A('3 Schritten.'),
+               sub='Mein Vorgehen, grob. Die Tiefe im Training.', cue='Wie viele Kopien im Store standen &#8594;', size=''),
+        s_proof('DER BELEG', 'Auch ein offizieller Store ist %s' % A('kein Beweis.'), big='26',
+                big_sub='gefälschte Wallet-Apps fand Kaspersky in Apples App Store. Verkleidet als MetaMask, Ledger, Coinbase und andere.',
+                ps=[D('Aufgefallen im März 2026, im chinesischen App Store. Ziel: deine 12 Wörter.')],
+                src=Q_FW, cue='Wie es bei mir lief &#8594;'),
+        s_point('MEIN FALL', 'Ich hab sie geladen, %s' % A('weil sie echt aussah.'),
+                ['Logo, Farben, Name. Für mich sah alles aus wie das Original.',
+                 D('Sie war gefälscht. 70.000 $ waren weg. Aussehen beweist null.')],
+                size='m', cue='Schritt 1 beginnt vor dem Store &#8594;'),
+        s_point('SCHRITT 1 VON 3', 'Den Link hole ich mir %s' % A('beim Anbieter selbst.'),
+                ['Ich gebe die Adresse des Anbieters selbst ein. Von dort geht es in den Store.',
+                 D('Kein Link aus Anzeige, Chat, Gruppe oder Mail. Genau dort warten die Kopien.')],
+                size='m', cue='Schritt 2 dauert 30 Sekunden &#8594;'),
+        s_point('SCHRITT 2 VON 3', 'Ich prüfe, wer die App %s' % A('gebaut hat.'),
+                ['Der Name des Entwicklers im Store muss zum Namen auf der Seite des Anbieters passen.',
+                 D('Weicht er ab, lösche ich die App. Egal, wie gut sie aussieht.')],
+                size='m', cue='Schritt 3 entlarvt jede Kopie &#8594;'),
+        s_point('SCHRITT 3 VON 3', 'Will eine App meine 12 Wörter zur %s, ist sie raus.' % A('„Prüfung“'),
+                ['Eine echte Wallet zeigt dir beim Einrichten neue Wörter. Eine „Prüfung“ deiner alten braucht sie nie.',
+                 D('Kaspersky rät, die Wörter nur auf der Hardware-Wallet selbst einzugeben, in keiner App.')],
+                size='m', src=Q_FW, cue='Dein Merkzettel vor dem nächsten Download &#8594;'),
+        s_memo('ZUM SPEICHERN', 'Drei Schritte, %s' % A('bevor du eine Wallet-App lädst.'), 'Dein Merkzettel', [
+            'Link nur über die Seite des Anbieters, selbst eingegeben.',
+            'Name des Entwicklers im Store gegen die Seite des Anbieters.',
+            'Will die App deine 12 Wörter zur „Prüfung“? Löschen.',
+            'Aussehen beweist null.',
+        ], 'Speichere dir das vor deinem nächsten Download.'),
+        s_point('KOSTENLOSES TRAINING', 'Das kostenlose Training findest du %s' % A('im Link in meiner Bio.'), meta=True, size='m'),
+    ],
+    alts=['Schritt für Schritt: 70.000 Dollar weg, weil eine App echt aussah. Seitdem lade ich eine Wallet-App nur nach 3 Schritten. Mein Vorgehen, grob, die Tiefe im Training',
+          'Der Beleg: 26 gefälschte Wallet-Apps fand Kaspersky in Apples App Store, verkleidet als MetaMask, Ledger, Coinbase und andere. Aufgefallen im März 2026 im chinesischen App Store, Ziel sind deine 12 Wörter. Quelle: Kaspersky, laut The Hacker News, April 2026',
+          'Mein Fall: Ich hab die App geladen, weil sie echt aussah. Logo, Farben, Name wie beim Original. Sie war gefälscht, 70.000 Dollar waren weg. Aussehen beweist null',
+          'Schritt 1 von 3: Den Link hole ich mir beim Anbieter selbst. Ich gebe die Adresse selbst ein und gehe von dort in den Store. Kein Link aus Anzeige, Chat, Gruppe oder Mail',
+          'Schritt 2 von 3: Ich prüfe, wer die App gebaut hat. Der Name des Entwicklers im Store muss zum Namen auf der Seite des Anbieters passen. Weicht er ab, lösche ich die App',
+          'Schritt 3 von 3: Will eine App meine 12 Wörter zur Prüfung, ist sie raus. Eine echte Wallet zeigt beim Einrichten neue Wörter. Kaspersky rät, die Wörter nur auf der Hardware-Wallet selbst einzugeben, in keiner App',
+          'Merkzettel, drei Schritte, bevor du eine Wallet-App lädst: Link nur über die Seite des Anbieters, selbst eingegeben; Name des Entwicklers im Store gegen die Seite des Anbieters; will die App deine 12 Wörter zur Prüfung, löschen; Aussehen beweist null. Speichere dir das vor deinem nächsten Download',
+          'Das kostenlose Training findest du im Link in meiner Bio'],
+    caption='''Logo echt, Farben echt, Name echt. Die App war es nie.
+
+Ich weiß, wie es dir geht. Du willst deine Coins sicher in einer eigenen Wallet haben. Du suchst die App, du findest sie, du lädst sie. Fühlt sich an wie der sichere Schritt.
+
+Mir ging es genauso. Ich hab eine Wallet-App geladen, weil sie echt aussah. Sie war gefälscht. 70.000 $ waren weg.
+
+Die Zahl dazu: Kaspersky fand 26 gefälschte Wallet-Apps in Apples App Store, verkleidet als MetaMask, Ledger, Coinbase und andere. Aufgefallen sind sie im März 2026 im chinesischen App Store. Ziel war jedes Mal die Seed-Phrase, deine 12 Wörter (Quelle: Kaspersky, laut The Hacker News, April 2026).
+
+Das habe ich herausgefunden. Meine 3 Schritte vor jedem Download:
+1. Den Link hole ich mir beim Anbieter selbst. Ich gebe die Adresse selbst ein und gehe von dort in den Store. Kein Link aus Anzeige, Chat, Gruppe oder Mail.
+2. Ich prüfe, wer die App gebaut hat. Der Name des Entwicklers im Store muss zur Seite des Anbieters passen. Weicht er ab, lösche ich die App.
+3. Will eine App meine 12 Wörter zur „Prüfung“, ist sie raus. Kaspersky rät, die Wörter nur auf der Hardware-Wallet selbst einzugeben, in keiner App (Quelle: Kaspersky).
+
+Dein Merkzettel:
+– Link nur über die Seite des Anbieters, selbst eingegeben.
+– Name des Entwicklers im Store gegen die Seite des Anbieters.
+– Will die App deine 12 Wörter zur „Prüfung“? Löschen.
+– Aussehen beweist null.
+
+Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.
+
+Keine Anbieter-Empfehlung, keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin von der Börse in eine eigene Wallet holen will und sich vor Betrug schützen möchte.
+
+Das kostenlose Training findest du im Link in meiner Bio.
+
+''' + TAGS)
+
+# ---------- Beitrag 72: FAQ (Kann ich mit Bitcoin im Alltag bezahlen? BTC Map 21.823 Orte Ende 2025; 2 Wege; Venezuela) ----------
+Q_BTCMAP = 'Quelle: BTC Map, Jahresrückblick 2025'
+POSTS['beitrag-72'] = dict(
+    date='2026-12-09', fmt='FAQ beantworten', topic='FAQ: „Kann ich mit Bitcoin im Alltag bezahlen?“ 21.823 Orte nehmen ihn an, 2 Wege und nur bei einem bekommt der Laden Bitcoin (BTC Map Jahresrückblick 2025, Krypto-Karte, Alltag in Venezuela)',
+    slides=[
+        s_hook('FAQ', '„Kann ich mit Bitcoin bezahlen?“ 21.823 Orte nehmen ihn an. Die Antwort hängt an %s' % A('2 Wegen.'),
+               sub='Ich lebe in Venezuela. Hier ist Krypto Alltag.', cue='Woher die 21.823 kommen &#8594;', size=''),
+        s_proof('DER BELEG', 'Eine Karte zählt die Orte, die %s' % A('Bitcoin annehmen.'), big='21.823',
+                big_sub='Orte weltweit nahmen Ende 2025 Bitcoin an, laut BTC Map. Ein Jahr davor waren es 13.672.',
+                ps=[D('Eine kostenlose Karte, gepflegt von Nutzern. Vor Ort zählt, was an der Kasse steht.')],
+                src=Q_BTCMAP, cue='Weg 1 kennt kaum ein Anfänger &#8594;'),
+        s_point('WEG 1 VON 2', 'Bitcoin aus der Wallet, %s' % A('beim Laden auf der Karte.'),
+                ['QR-Code an der Kasse scannen, aus der eigenen Wallet zahlen. Der Laden bekommt Bitcoin.',
+                 D('Dafür fällt eine Netzwerkgebühr an. Und es geht nur dort, wo der Laden mitmacht.')],
+                size='m', cue='Weg 2 geht überall mit Kartenzahlung &#8594;'),
+        s_point('WEG 2 VON 2', 'Die %s' % A('Krypto-Karte.'),
+                ['Hinhalten wie jede Bankkarte. Überall, wo Kartenzahlung geht.',
+                 D('Der Laden bekommt Euro. Dein Guthaben wird im Bezahlmoment getauscht, gegen eine Gebühr je nach Anbieter.')],
+                size='m', src=Q_CARD, cue='Die Frage, die vor beiden Wegen steht &#8594;'),
+        s_point('DIE ANTWORT', 'Ja. Davor steht %s' % A('eine andere Frage.'),
+                ['Wo liegen meine Coins, und wer hält den Schlüssel?',
+                 D('Ich hab lange gekauft, ohne zu verstehen, was. Das hat mich viel Geld gekostet. Bezahlen ist der letzte Schritt, nie der erste.')],
+                size='m', cue='Dein Merkzettel für den ersten Einkauf &#8594;'),
+        s_memo('ZUM SPEICHERN', 'Bitcoin im Alltag, %s' % A('in 4 Zeilen.'), 'Dein Merkzettel', [
+            'Orte, die Bitcoin annehmen, zeigt BTC Map.',
+            'Aus der Wallet zahlen kostet eine Netzwerkgebühr.',
+            'Mit der Krypto-Karte bekommt der Laden Euro.',
+            'Zuerst wissen, wer den Schlüssel hält. Dann zahlen.',
+        ], 'Speichere dir das für deinen ersten Einkauf mit Bitcoin.'),
+        s_point('KOSTENLOSES TRAINING', 'Das kostenlose Training findest du %s' % A('im Link in meiner Bio.'), meta=True, size='m'),
+    ],
+    alts=['FAQ: Kann ich mit Bitcoin bezahlen? 21.823 Orte nehmen ihn an, die Antwort hängt an 2 Wegen. Ich lebe in Venezuela, hier ist Krypto Alltag',
+          'Der Beleg: 21.823 Orte weltweit nahmen Ende 2025 Bitcoin an, laut BTC Map, ein Jahr davor waren es 13.672. Eine kostenlose Karte, gepflegt von Nutzern. Quelle: BTC Map, Jahresrückblick 2025',
+          'Weg 1 von 2: Bitcoin aus der Wallet, beim Laden auf der Karte. QR-Code an der Kasse scannen, aus der eigenen Wallet zahlen, der Laden bekommt Bitcoin. Dafür fällt eine Netzwerkgebühr an',
+          'Weg 2 von 2: Die Krypto-Karte. Hinhalten wie jede Bankkarte, überall, wo Kartenzahlung geht. Der Laden bekommt Euro, dein Guthaben wird im Bezahlmoment getauscht, gegen eine Gebühr je nach Anbieter. Quelle: BTC-ECHO zur OKX Card, 2026',
+          'Die Antwort: Ja. Davor steht eine andere Frage: Wo liegen meine Coins, und wer hält den Schlüssel? Ich hab lange gekauft, ohne zu verstehen, was. Bezahlen ist der letzte Schritt, nie der erste',
+          'Merkzettel, Bitcoin im Alltag in 4 Zeilen: Orte, die Bitcoin annehmen, zeigt BTC Map; aus der Wallet zahlen kostet eine Netzwerkgebühr; mit der Krypto-Karte bekommt der Laden Euro; zuerst wissen, wer den Schlüssel hält, dann zahlen. Speichere dir das für deinen ersten Einkauf mit Bitcoin',
+          'Das kostenlose Training findest du im Link in meiner Bio'],
+    caption='''Mit Bitcoin bezahlen geht. Ob der Laden dabei Bitcoin bekommt, entscheidet dein Weg.
+
+„Kann ich mit Bitcoin im Alltag bezahlen?“ Diese Frage stellen mir Krypto-Anfänger immer wieder. Dahinter steckt oft die Sorge: Ich kaufe etwas, das ich nie benutzen kann.
+
+Ich lebe in Venezuela. Hier ist Krypto Alltag.
+
+Die Zahl dazu: Ende 2025 nahmen weltweit 21.823 Orte Bitcoin an, ein Jahr davor waren es 13.672 (Quelle: BTC Map, Jahresrückblick 2025). BTC Map ist eine kostenlose Karte, die Nutzer pflegen. Vor Ort zählt, was an der Kasse steht.
+
+Die 2 Wege:
+1. Bitcoin aus der Wallet. Nur bei Läden, die Bitcoin annehmen. QR-Code an der Kasse scannen, aus der eigenen Wallet zahlen. Der Laden bekommt Bitcoin. Dafür fällt eine Netzwerkgebühr an.
+2. Die Krypto-Karte. Hinhalten wie jede Bankkarte, überall, wo Kartenzahlung geht. Der Laden bekommt Euro, dein Guthaben wird im Bezahlmoment getauscht, gegen eine Gebühr je nach Anbieter (Quelle: BTC-ECHO zur OKX Card, 2026).
+
+Die Antwort lautet also Ja. Davor steht eine andere Frage: Wo liegen meine Coins, und wer hält den Schlüssel? Ich hab lange gekauft, ohne zu verstehen, was. Das hat mich viel Geld gekostet. Bezahlen ist der letzte Schritt, nie der erste.
+
+Dein Merkzettel:
+– Orte, die Bitcoin annehmen, zeigt BTC Map.
+– Aus der Wallet zahlen kostet eine Netzwerkgebühr.
+– Mit der Krypto-Karte bekommt der Laden Euro.
+– Zuerst wissen, wer den Schlüssel hält. Dann zahlen.
+
+Keine Anbieter-Empfehlung, keine Kursprognose, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin an der Börse kaufen will und wissen möchte, was er damit im Alltag anfangen kann.
+
+Das kostenlose Training findest du im Link in meiner Bio.
+
+''' + TAGS)
+
+
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
     allpng = {}

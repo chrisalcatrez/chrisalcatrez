@@ -73,3 +73,5 @@ Wird von der täglichen Aufgabe gepflegt. Eine Zeile pro Beitrag: Nummer | Datum
 - 68 | 29.11.2026 | Erfolgsgeschichte | Informationsflut und Bestätigungssuche: damals 5.000 $ für ein fremdes Ja (Influencer-Coin), heute über 250 Kunden; die Frage umgedreht: „Verstehe ich, was ich kaufe?“
 - 69 | 30.11.2026 | Visueller Post | Venn-Diagramm: 3 Kreise bei Krypto-Betrug, Kontakt, Forderung nach den 12 Wörtern, Druck (Factsheet der EU-Aufsicht; Seed-Phrase am Telefon zum „Synchronisieren“)
 - 70 | 07.12.2026 | Frage an die Zielgruppe | Hand aufs Herz: In einer Krypto-Gruppe schon mal öffentlich um Hilfe gebeten? (Fall Lena: falscher „Community Support“, rund 1.000 € aus zwei Wallets; eigene Bestätigungssuche)
+- 71 | 08.12.2026 | Schritt-für-Schritt-Anleitung | Wallet-App: 70.000 $ weg, weil eine App echt aussah; meine 3 Schritte vor jedem Download (26 gefälschte Wallet-Apps in Apples App Store laut Kaspersky)
+- 72 | 09.12.2026 | FAQ beantworten | FAQ: „Kann ich mit Bitcoin im Alltag bezahlen?“ 21.823 Orte nehmen ihn an, 2 Wege und nur bei einem bekommt der Laden Bitcoin (BTC Map Jahresrückblick 2025, Krypto-Karte, Alltag in Venezuela)
