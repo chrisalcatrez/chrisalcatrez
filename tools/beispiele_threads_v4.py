@@ -484,7 +484,7 @@ Wer kauft, bevor er versteht, zahlt das Verstehen später mit.
 
 Sollte man vor dem ersten Kauf erklären können, was man da kauft?"""),
 
- dict(thema='BaFin-Erhebung zum Krypto-Wissen (Besitzer 57 % richtig)', feld='Einstieg', var='Fall', frei_ab='2026-10-30', verwendet=None,
+ dict(thema='BaFin-Erhebung zum Krypto-Wissen (Besitzer 57 % richtig)', feld='Einstieg', var='Fall', frei_ab='2026-10-30', verwendet='09.12.2026',
       text="""1.000 Befragte, 16 Fragen zu Krypto. Richtig waren 36 % der Antworten.
 
 So lief eine Erhebung der BaFin im April 2026. Bei 45 % der Fragen mussten die Befragten passen. Dabei besitzen rund 13 % der Erwachsenen Kryptowerte (Quelle: BaFin, 25.08.2026).
@@ -798,7 +798,7 @@ Ein Zähler auf einer Webseite schürft null.
 
 Hast du schon mal Gewinne gesehen, die nur auf einem Bildschirm existierten?"""),
 
- dict(thema='Cybertrading-Betrug am Fall Peter (Name geändert; gut 250 € Start, 83.000 € auf dem Handelskonto, 5 € ausgezahlt, Schaden rund 62.000 €)', feld='Betrug', var='These', frei_ab='2026-11-23', verwendet=None,
+ dict(thema='Cybertrading-Betrug am Fall Peter (Name geändert; gut 250 € Start, 83.000 € auf dem Handelskonto, 5 € ausgezahlt, Schaden rund 62.000 €)', feld='Betrug', var='These', frei_ab='2026-11-23', verwendet='09.12.2026',
       text="""Ein Berater, der täglich anruft, lebt von deinem Geld.
 
 Peter (Name geändert) aus meiner Community: „Laura“ rief mehrmals am Tag an und handelte für ihn. Gut 250 € zum Start, dann 5.000 € Bargeld von der Kreditkarte. Das Handelskonto zeigte 83.000 €, ausgezahlt wurden 5 €.
@@ -1004,7 +1004,7 @@ Heute verspricht eine Seite einen Airdrop, du verbindest die Wallet und drückst
 Echt aussehen ist die ganze Arbeit des Betrügers.
 
 Liest du, was du in der Wallet bestätigst, oder drückst du durch?"""),
- dict(thema='Love Scam mit Krypto-Plattform (rund 14 Mio. € in zwölf Monaten, fast tausend Fälle in Baden-Württemberg, Quelle Stuttgarter Zeitung nach dpa 20.02.2026)', feld='Betrug', var='These', frei_ab='2026-12-02', verwendet=None,
+ dict(thema='Love Scam mit Krypto-Plattform (rund 14 Mio. € in zwölf Monaten, fast tausend Fälle in Baden-Württemberg, Quelle Stuttgarter Zeitung nach dpa 20.02.2026)', feld='Betrug', var='These', frei_ab='2026-12-02', verwendet='08.12.2026',
       text="""Wer dich liebt, schickt dir keine Wallet-Adresse.
 
 Love Scam, Baden-Württemberg: rund 14 Mio. € in zwölf Monaten, fast tausend Fälle (Quelle: Stuttgarter Zeitung nach dpa, 20.02.2026). Erst Zuneigung, dann „meine Plattform“, dann die Gebühr vor der Auszahlung.
@@ -1236,4 +1236,26 @@ Heute weiß ich, wie solche Runden laufen: 438 Drahtzieher stecken laut Universi
 Ein Chat, in dem alle kaufen, braucht jemanden, der verkauft.
 
 Wer in deinem Chat hat den letzten Coin zuerst genannt?"""),
+
+ dict(thema='Fake-Admin mit meinem Namen in der Telegram-Gruppe eines Coin-Projekts (Mitglieder privat angeschrieben, Wallets leergeräumt, geschätzt 4.000 bis 5.000 €)', feld='Betrug', var='Fall', frei_ab='2026-12-22', verwendet=None,
+      text="""Geschätzt 4.000 bis 5.000 €. Gestohlen mit meinem Namen.
+
+Telegram-Gruppe eines Coin-Projekts, ich als Admin. Ein Fake-Account mit meinem Namen schrieb Mitglieder privat an. Wer antwortete, verlor seine Wallet. Auf meine Fragen nach dem Entwicklerteam: keine Antwort.
+
+Der Betrüger brauchte keinen Hack. Er brauchte einen Namen, dem die Gruppe vertraut, und ein privates Fenster.
+
+Vertrauen in einen Namen ist Vertrauen in ein Textfeld.
+
+Wie prüfst du, ob der Admin, der dir schreibt, der echte ist?"""),
+
+ dict(thema='Fake-Admin mit meinem Namen in der Telegram-Gruppe eines Coin-Projekts (Mitglieder privat angeschrieben, Wallets leergeräumt, geschätzt 4.000 bis 5.000 €)', feld='Betrug', var='These', frei_ab='2026-12-22', verwendet=None,
+      text="""Der Admin-Titel ist drei Buchstaben, die jeder haben kann.
+
+In der Telegram-Gruppe eines Coin-Projekts war ich Admin. Ein zweiter Account mit meinem Namen schrieb die Mitglieder privat an, geschätzt 4.000 bis 5.000 € weg. Mein Name, mein Titel, seine Wallet.
+
+Telegram zeigt dir einen Namen. Die Blockchain zeigt dir, wohin das Geld ging. Nur eins davon lässt sich frei wählen.
+
+Ein Name im Chat ist keine Identität.
+
+Würdest du einem Admin dein Wallet-Bild schicken, wenn er dich privat darum bittet?"""),
 ]
