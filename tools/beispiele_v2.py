@@ -3004,6 +3004,84 @@ Das kostenlose Training findest du im Link in meiner Bio.
 
 ''' + TAGS)
 
+# ---------- Beitrag 73: Aufzählung (Gebühr vor der Auszahlung: 4 Namen, eigene Netzwerkgebühr, Verbraucherzentrale) ----------
+Q_VZ_TRADING = 'Quelle: Verbraucherzentrale, „So erkennen Sie unseriöse Online-Tradingplattformen“'
+POSTS['beitrag-73'] = dict(
+    date='2026-12-10', fmt='Aufzählung', topic='Gebühr vor der Auszahlung: 4 Namen, eine Falle (eigene „Netzwerkgebühr“, ausgezahlt 0 $; Gewinnsteuer, Liquiditätsnachweis, Versicherung laut Verbraucherzentrale; ein Satz als Test)',
+    slides=[
+        s_hook('AUFZÄHLUNG', 'Ich hab für meine eigene Auszahlung bezahlt. Ausgezahlt: 0 $. %s' % A('Diese 4 Namen trägt die Falle.'),
+               sub='Ein Name hat mich Geld gekostet. Die anderen 3 laufen genauso.', cue='Wie es bei mir lief &#8594;', size=''),
+        s_proof('DER BELEG', 'Erst die Gebühr. Dann %s' % A('Stille.'), big='0 $',
+                big_sub='kamen bei mir an, nach der „Netzwerkgebühr“.',
+                ps=['Ein Fremder auf Instagram. Vor der Auszahlung verlangte er eine Gebühr. Ich hab gezahlt. Die Auszahlung kam nie.'],
+                cue='Name 1 klingt nach Technik &#8594;'),
+        s_point('NAME 1 VON 4', 'Die %s' % A('„Netzwerkgebühr“.'),
+                ['Diesen Namen kenne ich aus eigener Tasche. Er klingt nach Blockchain, nach Technik, nach normal.',
+                 D('Der Satz dazu: „Vor der Auszahlung fällt eine Netzwerkgebühr an.“ (nachgestellt)')],
+                size='m', cue='Name 2 klingt nach Finanzamt &#8594;'),
+        s_point('NAME 2 VON 4', 'Die %s' % A('„Gewinnsteuer“.'),
+                ['Auf dem Bildschirm steht ein Gewinn. Bevor er fließt, sollst du die Steuer darauf zahlen. Vorab, an die Plattform.',
+                 D('Der Satz dazu: „Erst die Steuer, dann die Auszahlung.“ (nachgestellt)')],
+                size='m', src=Q_VZ_TRADING, cue='Name 3 will einen Beweis von dir &#8594;'),
+        s_point('NAME 3 VON 4', 'Der %s' % A('„Liquiditätsnachweis“.'),
+                ['Du sollst zeigen, dass du selbst Geld hast. Mit einer neuen Einzahlung.',
+                 D('Der Satz dazu: „Zur Freigabe weisen Sie Ihre Liquidität nach.“ (nachgestellt)')],
+                size='m', src=Q_VZ_TRADING, cue='Name 4 klingt nach Schutz &#8594;'),
+        s_point('NAME 4 VON 4', 'Die %s' % A('„Versicherung“.'),
+                ['Dein Gewinn sei in Gefahr. Gegen eine Prämie wird er angeblich abgesichert.',
+                 D('Der Satz dazu: „Ohne Versicherung kein Schutz für Ihr Guthaben.“ (nachgestellt)')],
+                size='m', src=Q_VZ_TRADING, cue='Der eine Satz, der alle 4 entlarvt &#8594;'),
+        s_point('DER TEST', 'Ein Satz entlarvt %s' % A('alle 4.'),
+                ['„Zieht die Gebühr bitte von meinem Guthaben ab.“',
+                 D('Liegt das Geld wirklich da, lässt sich die Gebühr davon abziehen. Will die Plattform trotzdem frisches Geld, ist dein Guthaben nur eine Zahl auf dem Bildschirm.')],
+                size='m', cue='Alle 4 Namen zum Speichern &#8594;'),
+        s_memo('ZUM SPEICHERN', 'Vor der Auszahlung %s' % A('kein neues Geld.'), 'Dein Merkzettel', [
+            '„Netzwerkgebühr“ vorab: Stopp.',
+            '„Gewinnsteuer“ an die Plattform: Stopp.',
+            '„Liquiditätsnachweis“ per Einzahlung: Stopp.',
+            '„Versicherung“ für dein Guthaben: Stopp.',
+            'Dein Satz: „Zieht es vom Guthaben ab.“',
+        ], 'Speichere dir das, bevor jemand für deine Auszahlung Geld will.'),
+    ],
+    alts=['Aufzählung: Ich hab für meine eigene Auszahlung bezahlt, ausgezahlt wurden 0 Dollar. Diese 4 Namen trägt die Falle. Ein Name hat mich Geld gekostet, die anderen 3 laufen genauso',
+          'Der Beleg: Erst die Gebühr, dann Stille. 0 Dollar kamen bei mir an, nach der Netzwerkgebühr. Ein Fremder auf Instagram verlangte vor der Auszahlung eine Gebühr, ich hab gezahlt, die Auszahlung kam nie',
+          'Name 1 von 4: Die Netzwerkgebühr. Diesen Namen kenne ich aus eigener Tasche, er klingt nach Blockchain, nach Technik, nach normal. Nachgestellter Satz: Vor der Auszahlung fällt eine Netzwerkgebühr an',
+          'Name 2 von 4: Die Gewinnsteuer. Auf dem Bildschirm steht ein Gewinn, bevor er fließt, sollst du die Steuer darauf vorab an die Plattform zahlen. Nachgestellter Satz: Erst die Steuer, dann die Auszahlung. Quelle: Verbraucherzentrale',
+          'Name 3 von 4: Der Liquiditätsnachweis. Du sollst mit einer neuen Einzahlung zeigen, dass du selbst Geld hast. Nachgestellter Satz: Zur Freigabe weisen Sie Ihre Liquidität nach. Quelle: Verbraucherzentrale',
+          'Name 4 von 4: Die Versicherung. Dein Gewinn sei in Gefahr, gegen eine Prämie wird er angeblich abgesichert. Nachgestellter Satz: Ohne Versicherung kein Schutz für Ihr Guthaben. Quelle: Verbraucherzentrale',
+          'Der Test: Ein Satz entlarvt alle 4. Zieht die Gebühr bitte von meinem Guthaben ab. Liegt das Geld wirklich da, lässt sich die Gebühr davon abziehen. Will die Plattform trotzdem frisches Geld, ist dein Guthaben nur eine Zahl auf dem Bildschirm',
+          'Merkzettel, vor der Auszahlung kein neues Geld: Netzwerkgebühr vorab, Stopp; Gewinnsteuer an die Plattform, Stopp; Liquiditätsnachweis per Einzahlung, Stopp; Versicherung für dein Guthaben, Stopp; dein Satz: Zieht es vom Guthaben ab. Speichere dir das, bevor jemand für deine Auszahlung Geld will'],
+    caption='''Dein Guthaben steht auf dem Bildschirm. Nur rauskommen soll es erst gegen eine Zahlung.
+
+Ich weiß, wie es dir geht. Die Zahl ist da, der Gewinn sieht echt aus. Eine kleine Gebühr wirkt da wie der letzte Schritt.
+
+Mir ging es genauso. Ein Fremder auf Instagram wollte vor meiner Auszahlung eine „Netzwerkgebühr“. Ich hab gezahlt. Die Auszahlung kam nie. Ausgezahlt: 0 $.
+
+Das habe ich herausgefunden: Dieselbe Falle trägt viele Namen. Die Verbraucherzentrale beschreibt bei unseriösen Trading-Plattformen genau diese Forderungen vor der Auszahlung: Gewinnsteuern, sonstige Gebühren, einen Nachweis der eigenen Liquidität, eine angeblich nötige Versicherung. Eine Auszahlung erfolgt laut Verbraucherzentrale praktisch nie (Quelle: Verbraucherzentrale, „So erkennen Sie unseriöse Online-Tradingplattformen“).
+
+Die 4 Namen:
+1. Die „Netzwerkgebühr“. Klingt nach Blockchain und Technik. Hat mich Geld gekostet.
+2. Die „Gewinnsteuer“. Vorab an die Plattform, sonst keine Auszahlung.
+3. Der „Liquiditätsnachweis“. Du sollst mit einer neuen Einzahlung zeigen, dass du Geld hast.
+4. Die „Versicherung“. Dein Gewinn sei in Gefahr, eine Prämie soll ihn absichern.
+
+Der Test: „Zieht die Gebühr bitte von meinem Guthaben ab.“ Liegt das Geld wirklich da, lässt sich die Gebühr davon abziehen. Will die Plattform trotzdem frisches Geld, ist dein Guthaben nur eine Zahl auf dem Bildschirm.
+
+Dein Merkzettel:
+– „Netzwerkgebühr“ vorab: Stopp.
+– „Gewinnsteuer“ an die Plattform: Stopp.
+– „Liquiditätsnachweis“ per Einzahlung: Stopp.
+– „Versicherung“ für dein Guthaben: Stopp.
+– Dein Satz: „Zieht es vom Guthaben ab.“
+
+Die Sätze im Bild sind nachgestellt. Keine Anbieter-Empfehlung, keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der auf einer Börse oder Plattform Geld liegen hat und sich vor Betrug schützen will.
+
+Hat eine Plattform vor der Auszahlung schon mal Geld von dir verlangt? Schreib Ja oder Nein in die Kommentare.
+
+Speichere dir das, bevor jemand für deine Auszahlung Geld will.
+
+''' + TAGS)
+
 
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
