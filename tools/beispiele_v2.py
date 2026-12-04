@@ -3083,6 +3083,83 @@ Speichere dir das, bevor jemand für deine Auszahlung Geld will.
 ''' + TAGS)
 
 
+# ---------- Beitrag 74: Statement-Karussell (Hype-Coin mit Absicht verpassen; Memecoin-Verlust, Solidus Labs) ----------
+Q_PUMP = 'Quelle: Solidus Labs, Mai 2025, laut BeInCrypto'
+POSTS['beitrag-74'] = dict(
+    date='2026-12-11', fmt='Statement-Karussell', topic='Den nächsten Hype-Coin verpasse ich mit Absicht (über 7 Mio. neue Memecoins, unter 100.000 mit über 1.000 $ im Handel laut Solidus Labs; eigener Memecoin-Verlust; Gier)',
+    slides=[
+        s_hook('STATEMENT', 'Über 98 von 100 neuen Memecoins enden fast wertlos. Den nächsten Hype verpasse ich %s' % A('mit Absicht.'),
+               sub='Viele haben Angst, etwas zu verpassen. Ich hab Angst vor dem Gegenteil.',
+               cue='Die Zahl hinter den 98 &#8594;', size=''),
+        s_proof('DER BELEG', '7 Millionen Coins, %s' % A('fast alle wertlos.'),
+                big='7 Mio.', big_sub='neue Memecoins auf Pump.fun, Januar 2024 bis März 2025. Bei weniger als 100.000 lagen später über 1.000 $ im Handel.',
+                src=Q_PUMP + '. Pump.fun weist die Einordnung zurück.', cue='Auch ich hab so einen gekauft &#8594;'),
+        s_point('MEIN FALL', 'Ich hab mit einem Memecoin %s' % A('Geld verloren.'),
+                ['Gekauft hab ich ihn, weil er stieg.',
+                 D('Was ich da kaufe, hätte ich damals keinem erklären können.')],
+                size='m', cue='Warum Verpassen die billigere Seite ist &#8594;'),
+        s_point('DIE RECHNUNG', 'Verpassen kostet %s' % A('0 €.'),
+                ['Steigt ein Coin ohne mich, hab ich keinen Cent verloren.',
+                 D('Erwische ich einen der vielen, die fast wertlos enden, ist mein Geld meist weg.')],
+                size='m', cue='Dein Test, bevor dich ein Hype packt &#8594;'),
+        s_point('DER TEST', 'Kannst du in einem Satz sagen, %s' % A('was der Coin kann?'),
+                ['Kein Satz, kein Kauf.',
+                 D('„Alle reden drüber“ und „er steigt gerade“ zählen nie als Satz.')],
+                size='m', cue='Fair bleiben: wann Verpassen weh tut &#8594;'),
+        s_point('FAIR BLEIBEN', 'Manchmal steigt einer %s' % A('wirklich.'),
+                ['Dann schaue ich zu. Das ist der Preis meiner Regel.',
+                 D('Ich zahle ihn lieber als den Preis eines wertlosen Coins.')],
+                size='m', cue='Dein Merkzettel für den nächsten Hype &#8594;'),
+        s_memo('ZUM SPEICHERN', 'Bevor dich ein Hype packt, %s' % A('in 4 Zeilen.'), 'Dein Merkzettel', [
+            'Über 7 Mio. neue Memecoins, unter 100.000 mit über 1.000 $ im Handel.',
+            'Verpassen kostet 0 €.',
+            'Kein Satz, was der Coin kann? Kein Kauf.',
+            '„Alle reden drüber“ ist kein Grund.',
+        ], 'Schick das jemandem, der gerade einem Hype-Coin hinterherläuft.'),
+    ],
+    alts=['Statement: Über 98 von 100 neuen Memecoins enden fast wertlos. Den nächsten Hype verpasse ich mit Absicht. Viele haben Angst, etwas zu verpassen, ich hab Angst vor dem Gegenteil',
+          'Der Beleg: 7 Millionen Coins, fast alle wertlos. 7 Millionen neue Memecoins auf Pump.fun, Januar 2024 bis März 2025, bei weniger als 100.000 lagen später über 1.000 Dollar im Handel. Quelle: Solidus Labs, Mai 2025, laut BeInCrypto. Pump.fun weist die Einordnung zurück',
+          'Mein Fall: Ich hab mit einem Memecoin Geld verloren. Gekauft hab ich ihn, weil er stieg. Was ich da kaufe, hätte ich damals keinem erklären können',
+          'Die Rechnung: Verpassen kostet 0 Euro. Steigt ein Coin ohne mich, hab ich keinen Cent verloren. Erwische ich einen der vielen, die fast wertlos enden, ist mein Geld meist weg',
+          'Der Test: Kannst du in einem Satz sagen, was der Coin kann? Kein Satz, kein Kauf. Alle reden drüber und er steigt gerade zählen nie als Satz',
+          'Fair bleiben: Manchmal steigt einer wirklich. Dann schaue ich zu, das ist der Preis meiner Regel. Ich zahle ihn lieber als den Preis eines wertlosen Coins',
+          'Merkzettel, bevor dich ein Hype packt: über 7 Millionen neue Memecoins, unter 100.000 mit über 1.000 Dollar im Handel; Verpassen kostet 0 Euro; kein Satz, was der Coin kann, kein Kauf; alle reden drüber ist kein Grund. Schick das jemandem, der gerade einem Hype-Coin hinterherläuft'],
+    caption='''Alle jagen den Coin, der sich verhundertfachen soll. Ich lasse ihn mit Absicht vorbeiziehen.
+
+Mein Statement: Den nächsten Hype-Coin verpasse ich gern.
+
+Die Zahl dazu:
+– Auf der Plattform Pump.fun entstanden von Januar 2024 bis März 2025 über 7 Millionen neue Memecoins.
+– Bei weniger als 100.000 davon lagen später mehr als 1.000 $ im Handel. Das sind weniger als 2 von 100 (Quelle: Solidus Labs, Mai 2025, laut BeInCrypto).
+– Pump.fun weist die Einordnung der Studie zurück.
+
+Mein Fall:
+– Ich hab mit einem Memecoin Geld verloren.
+– Gekauft hab ich ihn, weil er stieg. Was ich da kaufe, hätte ich damals keinem erklären können.
+
+Die Rechnung:
+– Steigt ein Coin ohne mich, verliere ich 0 €.
+– Erwische ich einen der vielen, die fast wertlos enden, ist mein Geld meist weg.
+
+Der Test: Kannst du in einem Satz sagen, was der Coin kann? Kein Satz, kein Kauf. „Alle reden drüber“ und „er steigt gerade“ zählen nie als Satz.
+
+Fair bleiben: Manchmal steigt einer wirklich. Dann schaue ich zu. Das ist der Preis meiner Regel. Ich zahle ihn lieber als den Preis eines wertlosen Coins.
+
+Dein Merkzettel:
+– Über 7 Mio. neue Memecoins, unter 100.000 mit über 1.000 $ im Handel.
+– Verpassen kostet 0 €.
+– Kein Satz, was der Coin kann? Kein Kauf.
+– „Alle reden drüber“ ist kein Grund.
+
+Keine Kursprognose, keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin oder andere Coins an einer Börse kaufen will und sich vor Hype und Betrug schützen möchte.
+
+Hast du schon mal einen Coin gekauft, weil alle drüber sprachen? Schreib Ja oder Nein in die Kommentare.
+
+Schick das jemandem, der gerade einem Hype-Coin hinterherläuft.
+
+''' + TAGS)
+
+
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
     allpng = {}

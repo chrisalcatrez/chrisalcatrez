@@ -76,3 +76,4 @@ Wird von der täglichen Aufgabe gepflegt. Eine Zeile pro Beitrag: Nummer | Datum
 - 71 | 08.12.2026 | Schritt-für-Schritt-Anleitung | Wallet-App: 70.000 $ weg, weil eine App echt aussah; meine 3 Schritte vor jedem Download (26 gefälschte Wallet-Apps in Apples App Store laut Kaspersky)
 - 72 | 09.12.2026 | FAQ beantworten | FAQ: „Kann ich mit Bitcoin im Alltag bezahlen?“ 21.823 Orte nehmen ihn an, 2 Wege und nur bei einem bekommt der Laden Bitcoin (BTC Map Jahresrückblick 2025, Krypto-Karte, Alltag in Venezuela)
 - 73 | 10.12.2026 | Aufzählung | Gebühr vor der Auszahlung: 4 Namen, eine Falle (eigene „Netzwerkgebühr“, ausgezahlt 0 $; Gewinnsteuer, Liquiditätsnachweis, Versicherung laut Verbraucherzentrale; ein Satz als Test)
+- 74 | 11.12.2026 | Statement-Karussell | Den nächsten Hype-Coin verpasse ich mit Absicht (über 7 Mio. neue Memecoins, unter 100.000 mit über 1.000 $ im Handel laut Solidus Labs; eigener Memecoin-Verlust; Gier)
