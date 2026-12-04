@@ -851,7 +851,7 @@ Ein Anruf, der dein Geld zurückbringt, kommt nie von selbst.
 
 Wem würdest du nach einem Verlust zuerst glauben, Bank, Polizei oder Anwalt?"""),
 
- dict(thema='Rückhol-Betrug ohne Fall aus der Community (Bank, Polizei, BaFin-Taskforce, Anwalt mit Vorkasse; Quellen Verbraucherzentrale laut dpa 07.05.2026, BaFin laut Börse Online 27.10.2025, web.de 24.01.2025)', feld='Betrug', var='Story', frei_ab='2026-11-25', verwendet=None,
+ dict(thema='Rückhol-Betrug ohne Fall aus der Community (Bank, Polizei, BaFin-Taskforce, Anwalt mit Vorkasse; Quellen Verbraucherzentrale laut dpa 07.05.2026, BaFin laut Börse Online 27.10.2025, web.de 24.01.2025)', feld='Betrug', var='Story', frei_ab='2026-11-25', verwendet='2026-12-10',
       text="""Nach 70.000 $ Verlust hätte ich jedem geglaubt, der sie zurückholt.
 
 Ich kenne den Zustand danach. Man sucht Bestätigung, bei jedem, der sie anbietet.
@@ -934,7 +934,7 @@ Diesmal reichte die Kasse. Das Guthaben der Kunden hing an ihr, keine Sekunde an
 Ein Login ist ein Zugang, kein Besitz.
 
 Wie lange liegt dein Krypto schon auf einer Börse, ohne dass du es je bewegt hast?"""),
- dict(thema='Binance-Hack 29.10.2026 (6,3 Mrd. $, gefälschtes Vorstellungsgespräch; Guthaben auf der Börse ist ein Versprechen)', feld='Sicherheit', var='Fall', frei_ab='2026-11-28', verwendet=None,
+ dict(thema='Binance-Hack 29.10.2026 (6,3 Mrd. $, gefälschtes Vorstellungsgespräch; Guthaben auf der Börse ist ein Versprechen)', feld='Sicherheit', var='Fall', frei_ab='2026-11-28', verwendet='2026-12-10',
       text="""6,34 Mrd. $ in vier Stunden. Acht Wochen Vorbereitung.
 
 Binance, 29.10.2026, 20:05 UTC, Eindämmung 00:10 UTC (Quelle: cryptoticker, 03.11.2026). Der Einstieg im September: ein gefälschtes Vorstellungsgespräch mit Schadsoftware in der Programmieraufgabe. Am 20.10. zwei Rechner von Wallet-Ingenieuren (Quelle: bitcoinbasis, 07.11.2026).
@@ -1047,7 +1047,7 @@ Zwölf Wörter, die ein Fremder hört, sind keine Wallet mehr.
 
 Wie hättest du auf „verifizieren“ reagiert?"""),
 
- dict(thema='Bitcoin-Automat: Anruf von „Polizei“ oder „Behörde“, Bargeld abheben, QR-Code (FBI: über 388 Mio. $ 2025)', feld='Betrug', var='These', frei_ab='2026-12-07', verwendet=None,
+ dict(thema='Bitcoin-Automat: Anruf von „Polizei“ oder „Behörde“, Bargeld abheben, QR-Code (FBI: über 388 Mio. $ 2025)', feld='Betrug', var='These', frei_ab='2026-12-07', verwendet='2026-12-11',
       text="""Wer dein Geld „in Sicherheit bringen“ will, bringt es zu sich.
 
 2025 meldeten Opfer in den USA über 388 Mio. $, verschwunden über Bitcoin-Automaten. Über 13.400 Meldungen, mehr als die Hälfte von Menschen über 50 (Quelle: FBI, 15.05.2026). Der Ablauf ist immer gleich: Anruf, Bargeld abheben, Automat, QR-Code.
@@ -1258,4 +1258,24 @@ Telegram zeigt dir einen Namen. Die Blockchain zeigt dir, wohin das Geld ging. N
 Ein Name im Chat ist keine Identität.
 
 Würdest du einem Admin dein Wallet-Bild schicken, wenn er dich privat darum bittet?"""),
+ dict(thema='Angst vor Wertverlust und Bestätigungssuche (Bitkom, 20.05.2025: 1.004 Befragte, 71 % lehnen einen Kauf derzeit ab, 76 % davon aus Angst vor Wertverlust, 50 % fürchten den Verlust des Zugriffs, 26 % wissen nie, wie man kauft)', feld='Psychologie', var='Fall', frei_ab='2026-12-25', verwendet=None,
+      text="""71 von 100 wollen keine Krypto. 76 % davon aus Angst vor dem Verlust.
+
+Von denen, die einen Kauf ablehnen, fürchten 76 % den Wertverlust, 50 % den Verlust des Zugriffs (Quelle: Bitkom, 20.05.2025, 1.004 Befragte).
+
+Mein Verlust kam aus keiner dieser Richtungen. Weit über 70.000 $ gingen an Betrüger und an Coins, die ich nie verstanden hab.
+
+Die Angst zeigt auf den Kurs. Das Geld geht durch die Hintertür.
+
+Wovor hast du beim Thema Krypto am meisten Angst?"""),
+ dict(thema='Angst vor Wertverlust und Bestätigungssuche (Bitkom, 20.05.2025: 1.004 Befragte, 71 % lehnen einen Kauf derzeit ab, 76 % davon aus Angst vor Wertverlust, 50 % fürchten den Verlust des Zugriffs, 26 % wissen nie, wie man kauft)', feld='Psychologie', var='These', frei_ab='2026-12-25', verwendet=None,
+      text="""Angst vor dem Verlust schützt vor keinem Verlust.
+
+76 % derer, die Krypto ablehnen, fürchten den Wertverlust (Quelle: Bitkom, 20.05.2025, 1.004 Befragte). Die Angst hatte ich auch. Gekauft hab ich trotzdem, nach dem Ja von Fremden.
+
+Angst bremst den ersten Schritt und keinen Betrüger. Meine 70.000 $ nahm eine Wallet-App, die echt aussah. Die Angst war da.
+
+Wer aus Angst fremde Bestätigung sucht, kauft am Ende fremde Fehlgriffe.
+
+Hat dich Angst schon mal vor einem Kauf bewahrt, oder nur verzögert?"""),
 ]
