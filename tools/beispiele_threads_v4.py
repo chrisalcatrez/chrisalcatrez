@@ -1273,7 +1273,7 @@ Wovor hast du beim Thema Krypto am meisten Angst?"""),
 
 76 % derer, die Krypto ablehnen, fürchten den Wertverlust (Quelle: Bitkom, 20.05.2025, 1.004 Befragte). Die Angst hatte ich auch. Gekauft hab ich trotzdem, nach dem Ja von Fremden.
 
-Angst bremst den ersten Schritt und keinen Betrüger. Meine 70.000 $ nahm eine Wallet-App, die echt aussah. Die Angst war da.
+Angst bremst den ersten Schritt und keinen Betrüger. Meine 70.000 $ nahm eine Wallet-App, die echt aussah. Angst war da.
 
 Wer aus Angst fremde Bestätigung sucht, kauft am Ende fremde Fehlgriffe.
 
