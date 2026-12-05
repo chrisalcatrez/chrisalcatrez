@@ -190,7 +190,7 @@ Die 21 Antworten haben mehr Leute erreicht als die 2 Likes. Spott verteilt Warnu
 
 Was hat dich dein teuerstes „selbst schuld“ gekostet?"""),
 
- dict(thema='„Erfunden“ und „selbst schuld“ unter dem ersten Beitrag', feld='Psychologie', var='Story', frei_ab='2026-10-23', verwendet=None,
+ dict(thema='„Erfunden“ und „selbst schuld“ unter dem ersten Beitrag', feld='Psychologie', var='Story', frei_ab='2026-10-23', verwendet='12.12.2026',
       text="""Drei Entscheidungen, drei Mal mein Finger, zusammen weit über 70.000 $.
 
 App geladen, weil sie echt aussah. Gebühr gezahlt, weil die Auszahlung angeblich wartete. Coin gekauft, weil ein bekanntes Gesicht dahinterstand.
@@ -787,7 +787,7 @@ Das beste Gerät verliert gegen einen freundlichen Anruf.
 
 Wem hast du zuletzt am Telefon etwas vorgelesen, das geheim bleiben sollte?"""),
 
- dict(thema='Cloud-Mining am Fall HashFlare (über 577 Mio. $ Verträge 2015 bis 2019, gefälschte Dashboards, Quelle US-Justizministerium 13.02.2025 und 12.08.2025)', feld='Betrug', var='Fall', frei_ab='2026-11-21', verwendet=None,
+ dict(thema='Cloud-Mining am Fall HashFlare (über 577 Mio. $ Verträge 2015 bis 2019, gefälschte Dashboards, Quelle US-Justizministerium 13.02.2025 und 12.08.2025)', feld='Betrug', var='Fall', frei_ab='2026-11-21', verwendet='12.12.2026',
       text="""Über 577 Mio. $ für Rechenleistung. Die Rechner fehlten für den Großteil.
 
 HashFlare verkaufte von 2015 bis 2019 Cloud-Mining-Verträge. Das Dashboard zeigte Gewinne, die Daten waren gefälscht. Für den Großteil des versprochenen Schürfens gab es keine Rechner (Quelle: US-Justizministerium, 13.02.2025). 2025 bekannten sich die Betreiber schuldig, Vermögen über 450 Mio. $ wurde eingezogen.
