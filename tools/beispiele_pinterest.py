@@ -1299,6 +1299,25 @@ PINS = [
                          'Gekauft oder offen dafür (Bitkom 2025).'),
           points=['Alter ist kein Grund', 'Verstehen vor dem Kauf', 'Klein, mit festem Tag'],
           cta='Speichern, falls dich das Alter bremst', size='xs')])),
+ # 12.12.2026 (Samstag, Winterzeit): Tag war in Metricool frei. Rotation nach p-118 (Balken): Kurve -> Zahl. Farben nach p-118 (hell): akzent -> schwarz.
+ # Neue Themen: Nachkaufen bei steigendem Kurs (eigene Fakten, Memecoin; Gier zuletzt p-44 am 31.10.), Fall Peter mit 83.000 € gegen 5 € (zuletzt p-57 am 07.11.).
+ dict(d='2026-12-12', t='11:21', board=B_ANF, f='Kurve', farbe='akzent', bild='p-119',
+      titel='Bitcoin Sparplan: Kurs steigt, nachkaufen? 3 Regeln gegen die Gier (Memecoin gekauft, weil er stieg)',
+      text="""Bitcoin Sparplan heißt bei mir: fester Tag, feste Summe. Steigt der Kurs, bekommt die Summe weniger Bitcoin. Fällt er, mehr. Früher lief es andersrum. Meinen Memecoin hab ich gekauft, weil alle darüber redeten und der Kurs stieg. Was er kann, wusste ich kaum. Zwei Tage Thema, dann ein Minus in echten Dollar. Heute legt der Kalender den Kauftag fest, kein Chart. Ein Kurs, der ohne mich steigt, kostet mich null. Keine Kursprognose, keine Coin-Empfehlung. Kostenloses Training über den Link.""",
+      alt='Bitcoin Sparplan: Kurve mit Kaufpunkten in festem Abstand, auch wenn der Kurs steigt, darunter drei Regeln gegen Gier.',
+      build=lambda: build_pin('p-119', [pin2('acc', 'Kurs steigt. Mehr kaufen? <em>3&nbsp;Regeln</em> gegen Gier',
+          visual=vz_curve('Fester Tag, feste Summe. Steigt der Kurs, bekommt die Summe weniger Bitcoin. Der Takt bleibt.'),
+          points=['Summe bleibt, auch im Grün', 'Ein Anstieg ist kein Kaufgrund', 'Verpassen kostet null'],
+          cta='Speichern, bevor du bei grünen Zahlen nachkaufst', size='xs')])),
+
+ dict(d='2026-12-12', t='20:09', board=B_BET, f='Zahl', farbe='schwarz', bild='p-120',
+      titel='Krypto Betrug erkennen: 5 € ausgezahlt von 83.000 € Guthaben, 3 Regeln, bevor du Geld nachschießt',
+      text="""Krypto Betrug erkennen an der Auszahlung: Peter (Name geändert) kam über eine Werbung auf Instagram. Für gut 250 € wurde sein Handelskonto „aktiviert“. „Laura“ rief mehrmals täglich an und handelte für ihn. Als sie 5.000 € privat dazulegen wollte, holte er 5.000 € bar von der Kreditkarte. Sein Konto zeigte 83.000 €. Ausgezahlt wurden 5 €. Schaden laut Anzeige rund 62.000 €. Bei mir hieß der Haken Netzwerkgebühr. Gezahlt, Auszahlung nie. Kostenloses Training über den Link.""",
+      alt='Krypto Betrug erkennen: große Zahl 5 €, ausgezahlt von 83.000 € auf dem Bildschirm, Fall Peter, Name geändert, drei Regeln.',
+      build=lambda: build_pin('p-120', [pin2('', 'Konto zeigt 83.000 €, ausgezahlt <em>5&nbsp;€</em>',
+          visual=vz_num('<span style="font-size:150px">5&nbsp;€</span>', 'So viel kam von 83.000 € „Guthaben“ bei Peter an (Name geändert). Davor hatte er 5.000 € bar nachgelegt.'),
+          points=['Bildschirm-Zahl ist kein Geld', 'Fremde handeln nie für dich', 'Kein Geld für die Auszahlung'],
+          cta='Speichern, bevor dein Konto Gewinne zeigt', size='sm')])),
 ]
 
 if __name__ == '__main__':
