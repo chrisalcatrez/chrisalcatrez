@@ -3160,6 +3160,46 @@ Schick das jemandem, der gerade einem Hype-Coin hinterherläuft.
 ''' + TAGS)
 
 
+# ---------- Beitrag 75: Gegenueberstellung (Fall Peter: 83.000 € angezeigt, 5 € ausgezahlt; was er sah vs. was es heisst) ----------
+POSTS['beitrag-75'] = dict(
+    date='2026-12-12', fmt='Gegenüberstellung', topic='Fall Peter: 83.000 € auf dem Bildschirm, 5 € ausgezahlt; was er sah vs. was es heißt („Laura“, Anrufe mehrmals täglich, 5.000 € „privat“ dazugelegt; rund 62.000 € laut Anzeige)',
+    slides=[
+        s_vs('WAS ER SAH · WAS ES HEISST', '83.000 € auf dem Bildschirm. %s' % A('5 € ausgezahlt.'),
+             'WAS PETER SAH', ['„Laura“, Abteilungsleiterin, zehn Jahre Erfahrung', 'Anrufe mehrmals am Tag', '„Ich lege 5.000 € privat dazu.“', '83.000 € im Handelskonto'],
+             'WAS ES HEISST', ['Ein Titel am Telefon beweist null', 'Wer so oft anruft, will die nächste Einzahlung', 'Geschenktes Geld ist der Köder für deins', 'Zählen tut nur, was ausgezahlt wird'],
+             'Schick das jemandem, dem gerade jemand am Telefon beim Traden hilft.',
+             src='Fall Peter (Name geändert), Schaden laut seiner Anzeige rund 62.000 €. Satz im Bild nachgestellt.'),
+    ],
+    alts=['Gegenüberstellung, was er sah und was es heißt: 83.000 Euro auf dem Bildschirm, 5 Euro ausgezahlt. Was Peter sah: Laura, Abteilungsleiterin, zehn Jahre Erfahrung; Anrufe mehrmals am Tag; ich lege 5.000 Euro privat dazu; 83.000 Euro im Handelskonto. Was es heißt: Ein Titel am Telefon beweist null; wer so oft anruft, will die nächste Einzahlung; geschenktes Geld ist der Köder für deins; zählen tut nur, was ausgezahlt wird. Fall Peter, Name geändert, Schaden laut seiner Anzeige rund 62.000 Euro, Satz im Bild nachgestellt. Schick das jemandem, dem gerade jemand am Telefon beim Traden hilft'],
+    caption='''Eine „Abteilungsleiterin“ rief ihn mehrmals am Tag an. Am Ende fehlten rund 62.000 €.
+
+Peter (Name geändert) aus meiner Community hat der anonymen Veröffentlichung zugestimmt.
+
+So lief es:
+– Er kam über eine Werbung auf Instagram. Versprochen: gute Gewinne, ein Nebeneinkommen.
+– Für gut 250 € wurde sein Handelskonto „aktiviert“.
+– „Laura“, angeblich zehn Jahre Erfahrung und Abteilungsleiterin, telefonierte mehrmals täglich mit ihm und handelte für ihn.
+– Für ein Sechs-Monats-Angebot über 10.000 € wollte sie 5.000 € privat dazulegen. Er holte 5.000 € als Bargeld von der Kreditkarte.
+– Sein Handelskonto zeigte 83.000 €. Ausgezahlt wurden 5 €.
+– Schaden laut seiner Anzeige: rund 62.000 €, einschließlich Forderungen aus zurückgebuchten Zahlungen.
+
+Was er sah, was es heißt:
+– „Abteilungsleiterin, zehn Jahre Erfahrung“: Ein Titel am Telefon beweist null.
+– Anrufe mehrmals am Tag: Wer so oft anruft, will die nächste Einzahlung.
+– „Ich lege 5.000 € privat dazu“: Geschenktes Geld ist der Köder für deins.
+– 83.000 € im Konto: Zählen tut nur, was ausgezahlt wird.
+
+Ich kenne die Zahl auf dem Bildschirm. Bei mir wollte ein Fremder von Instagram vor der Auszahlung eine „Netzwerkgebühr“. Ich hab gezahlt. Die Auszahlung kam nie.
+
+Der Satz im Bild ist nachgestellt. Keine Anbieter-Empfehlung, keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der über eine Werbung auf eine Trading-Plattform gestoßen ist und sich vor Betrug schützen will.
+
+Hat dich nach einer Werbung schon mal jemand angerufen und Hilfe beim Traden angeboten? Schreib Ja oder Nein in die Kommentare.
+
+Schick das jemandem, dem gerade jemand am Telefon beim Traden hilft.
+
+''' + TAGS)
+
+
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
     allpng = {}
