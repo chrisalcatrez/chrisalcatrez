@@ -130,3 +130,5 @@ Die vier Themen-Pinnwände sind seit 30.09.2026 angelegt. Pinterest-IDs (als boa
 - 118 | 11.12.2026 20:36 | Krypto für Anfänger | Balken (hell) | Krypto für Anfänger: Zu alt? 26 % der 50- bis 64-Jährigen sind offen für Krypto (Bitkom), 3 Regeln | pinterest/p-118.png | eingeplant
 - 119 | 12.12.2026 11:21 | Krypto für Anfänger | Kurve (akzent) | Bitcoin Sparplan: Kurs steigt, nachkaufen? 3 Regeln gegen die Gier (Memecoin gekauft, weil er stieg) | pinterest/p-119.png | eingeplant
 - 120 | 12.12.2026 20:09 | Krypto-Betrug erkennen | Zahl (schwarz) | Krypto Betrug erkennen: 5 € ausgezahlt von 83.000 € Guthaben, 3 Regeln, bevor du Geld nachschießt | pinterest/p-120.png | eingeplant
+- 121 | 13.12.2026 11:04 | Krypto-Betrug erkennen | Stempel (hell) | Krypto Betrug erkennen: „Das bleibt unter uns“? 3 Warnsignale, wenn jemand dein Schweigen verlangt | pinterest/p-121.png | eingeplant
+- 122 | 13.12.2026 20:23 | Bitcoin sicher aufbewahren | Entscheidungsbaum (schwarz) | Krypto Wallet: Handy weg, Bitcoin weg? 3 Fragen, die das entscheiden (12 Wörter holen ihn zurück) | pinterest/p-122.png | eingeplant

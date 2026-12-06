@@ -1318,6 +1318,25 @@ PINS = [
           visual=vz_num('<span style="font-size:150px">5&nbsp;€</span>', 'So viel kam von 83.000 € „Guthaben“ bei Peter an (Name geändert). Davor hatte er 5.000 € bar nachgelegt.'),
           points=['Bildschirm-Zahl ist kein Geld', 'Fremde handeln nie für dich', 'Kein Geld für die Auszahlung'],
           cta='Speichern, bevor dein Konto Gewinne zeigt', size='sm')])),
+ # 13.12.2026 (Sonntag, Winterzeit): Tag war in Metricool frei. Rotation nach p-120 (Zahl): Stempel -> Foto; der Foto-Pin entfällt diese Woche (p-113 am 09.12. war der Foto-Pin der Woche), darum Entscheidungsbaum. Farben nach p-120 (schwarz): hell -> schwarz.
+ # Kein Fall aus der Community (Peter läuft am 12.12. in p-120). Neue Themen: Schweigen als Warnsignal (Commerzbank, Warnung vor Anlagebetrug; Polizei Berlin, Hinweise für Bankmitarbeitende), Handy-Verlust und Wiederherstellung über die 12 Wörter (BTC-ECHO Academy).
+ dict(d='2026-12-13', t='11:04', board=B_BET, f='Stempel', farbe='hell', bild='p-121',
+      titel='Krypto Betrug erkennen: „Das bleibt unter uns“? 3 Warnsignale, wenn jemand dein Schweigen verlangt',
+      text="""Krypto Betrug erkennen am Satz „Das bleibt unter uns“. Täter steuern, was Betroffene der Familie und der Bank erzählen, damit keiner von außen stört (Quelle: Commerzbank, Warnung vor Anlagebetrug). Am Schalter heißt es dann, das Geld sei für eine Reise (Quelle: Polizei Berlin, Hinweise für Bankmitarbeitende, 02.03.2026). Ich hab früher jeden gefragt, ob ich kaufen soll. Heute frage ich genau dann jemanden, wenn mir einer sagt, ich soll keinen fragen. Kostenloses Training über den Link.""",
+      alt='Krypto Betrug erkennen: Stempel Geheim schräg im Rahmen, darunter drei Warnsignale, wenn jemand Schweigen verlangt.',
+      build=lambda: build_pin('p-121', [pin2('light', '„Das bleibt unter uns“? <em>3&nbsp;Warnsignale</em>',
+          visual=vz_stamp('Geheim', small=True, sub='Betrüger steuern, was du der Bank und deiner Familie sagst.'),
+          points=['Anderer Grund für die Bank', 'Erzähl es keinem', 'Keiner darf davon wissen'],
+          marks='warn', cta='Speichern für das nächste „Unter uns“', size='sm', center=True)])),
+
+ dict(d='2026-12-13', t='20:23', board=B_SIC, f='Entscheidungsbaum', farbe='schwarz', bild='p-122',
+      titel='Krypto Wallet: Handy weg, Bitcoin weg? 3 Fragen, die das entscheiden (12 Wörter holen ihn zurück)',
+      text="""Krypto Wallet auf dem Handy, und das Handy ist weg. Die Coins liegen auf der Blockchain, kein Gerät hält sie. Mit den 12 Wörtern in richtiger Reihenfolge holst du sie auf ein neues Gerät. Ohne Backup ist der Zugriff dauerhaft weg (Quelle: BTC-ECHO Academy, Wallet wiederherstellen, 13.11.2026). Mein Geld ging an eine gefälschte Wallet-App, 70.000 $. Da halfen keine Wörter, die App gehörte dem Betrüger. Darum: App nur vom Anbieter selbst, Wörter auf Papier. Kostenloses Training über den Link.""",
+      alt='Krypto Wallet: Entscheidungsbaum mit drei Fragen zum Handy-Verlust, Ja heißt Risiko, am Ende holen die 12 Wörter sie zurück.',
+      build=lambda: build_pin('p-122', [pin2('', 'Handy weg, Bitcoin weg? <em>3&nbsp;Fragen</em>',
+          visual=vz_flow(['Liegen die 12 Wörter nur im Handy?', 'Backup nie auf Lesbarkeit geprüft?', 'App ohne eigene PIN oder Sperre?'],
+                         'Handy weg, Coins bleiben. Die Wörter holen sie zurück.', ja='Risiko'),
+          cta='Speichern, bevor dein Handy mal weg ist', size='sm')])),
 ]
 
 if __name__ == '__main__':
