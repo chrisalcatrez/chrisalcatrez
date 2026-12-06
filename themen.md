@@ -78,3 +78,4 @@ Wird von der täglichen Aufgabe gepflegt. Eine Zeile pro Beitrag: Nummer | Datum
 - 73 | 10.12.2026 | Aufzählung | Gebühr vor der Auszahlung: 4 Namen, eine Falle (eigene „Netzwerkgebühr“, ausgezahlt 0 $; Gewinnsteuer, Liquiditätsnachweis, Versicherung laut Verbraucherzentrale; ein Satz als Test)
 - 74 | 11.12.2026 | Statement-Karussell | Den nächsten Hype-Coin verpasse ich mit Absicht (über 7 Mio. neue Memecoins, unter 100.000 mit über 1.000 $ im Handel laut Solidus Labs; eigener Memecoin-Verlust; Gier)
 - 75 | 12.12.2026 | Gegenüberstellung | Fall Peter: 83.000 € auf dem Bildschirm, 5 € ausgezahlt; was er sah vs. was es heißt („Laura“, Anrufe mehrmals täglich, 5.000 € „privat“ dazugelegt; rund 62.000 € laut Anzeige)
+- 76 | 13.12.2026 | Nischenmythos entlarven | Mythos: „Für den Einstieg brauchst du viel Geld“ (70.000 $ an eine gefälschte Wallet-App, die Summe schützte null; höchstens 5 % des Vermögens laut Verbraucherzentrale; 3 Fragen vor dem ersten Kauf)

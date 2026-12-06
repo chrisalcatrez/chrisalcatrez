@@ -3200,6 +3200,90 @@ Schick das jemandem, dem gerade jemand am Telefon beim Traden hilft.
 ''' + TAGS)
 
 
+
+# ---------- Beitrag 76: Nischenmythos (Für den Einstieg brauchst du viel Geld; 70.000 $, Verbraucherzentrale höchstens 5 %) ----------
+Q_VZ5 = 'Quelle: Verbraucherzentrale, „Bitcoin: Vom alternativen Zahlungsmittel zum Spekulationsobjekt“, Stand 26.01.2026'
+POSTS['beitrag-76'] = dict(
+    date='2026-12-13', fmt='Nischenmythos entlarven', topic='Mythos: „Für den Einstieg brauchst du viel Geld“ (70.000 $ an eine gefälschte Wallet-App, die Summe schützte null; höchstens 5 % des Vermögens laut Verbraucherzentrale; 3 Fragen vor dem ersten Kauf)',
+    slides=[
+        s_hook('MYTHOS', '„Für den Einstieg brauchst du %s' % A('viel Geld.“'),
+               sub='Ich hab 70.000 $ verloren. Die Summe hat mich null geschützt. Sie hat den Fehlgriff nur teurer gemacht.',
+               cue='Zuerst meine 70.000 $ &#8594;', size=''),
+        s_proof('MEIN LEHRGELD', 'Viel Geld, %s' % A('null Schutz.'),
+                big='70.000 $', big_sub='weg durch eine gefälschte Wallet-App. Geladen hab ich sie, weil sie echt aussah.',
+                cue='Was die Verbraucherzentrale zur Summe sagt &#8594;'),
+        s_proof('DER BELEG', 'Die Verbraucherzentrale nennt %s' % A('eine Obergrenze.'),
+                big='5 %', big_sub='deines Vermögens, höchstens. Und nur Geld, auf das du notfalls verzichten kannst.',
+                src=Q_VZ5, cue='Was die Summe wirklich entscheidet &#8594;'),
+        s_point('DIE WAHRHEIT', 'Die Summe entscheidet nur, %s' % A('wie teuer ein Fehlgriff wird.'),
+                ['Mit viel Geld war mein Fehlgriff fünfstellig.',
+                 D('Ein kleiner Betrag macht einen Fehlgriff klein. Sicherer macht ihn nur eins.')],
+                size='m', cue='Was dich vor dem Fehlgriff schützt &#8594;'),
+        s_point('WAS SCHÜTZT', 'Verstehen, was du kaufst. %s' % A('Vor dem ersten Euro.'),
+                ['Mein Wendepunkt kam ohne neues Geld. Ich hab Schritt für Schritt verstanden, was ich kaufe.',
+                 D('Daraus wurde ein einfaches, langfristiges System.')],
+                size='m', cue='Deine 3 Fragen vor dem ersten Kauf &#8594;'),
+        s_point('DEIN TEST', 'Drei Fragen %s' % A('vor dem ersten Kauf.'),
+                ['1. Kann ich in einem Satz sagen, was ich kaufe?',
+                 '2. Darf das Geld lange liegen, auch bei minus der Hälfte?',
+                 D('3. Sind es höchstens 5 % meines Vermögens?')],
+                size='m', cue='Dein Merkzettel zum Speichern &#8594;'),
+        s_memo('ZUM SPEICHERN', 'Bevor du anfängst, %s' % A('in 4 Zeilen.'), 'Dein Merkzettel', [
+            'Viel Geld schützt null. Es macht Fehlgriffe teurer.',
+            'Höchstens 5 % deines Vermögens, laut Verbraucherzentrale.',
+            'Nur Geld, auf das du notfalls verzichten kannst.',
+            'Erst verstehen, dann kaufen.',
+        ], 'Speichere dir das für deinen ersten Kauf.'),
+    ],
+    alts=['Mythos: Für den Einstieg brauchst du viel Geld. Ich hab 70.000 Dollar verloren, die Summe hat mich null geschützt, sie hat den Fehlgriff nur teurer gemacht',
+          'Mein Lehrgeld: Viel Geld, null Schutz. 70.000 Dollar weg durch eine gefälschte Wallet-App, geladen hab ich sie, weil sie echt aussah',
+          'Der Beleg: Die Verbraucherzentrale nennt eine Obergrenze. Höchstens 5 Prozent deines Vermögens, und nur Geld, auf das du notfalls verzichten kannst. Quelle: Verbraucherzentrale, Bitcoin: Vom alternativen Zahlungsmittel zum Spekulationsobjekt, Stand 26.01.2026',
+          'Die Wahrheit: Die Summe entscheidet nur, wie teuer ein Fehlgriff wird. Mit viel Geld war mein Fehlgriff fünfstellig. Ein kleiner Betrag macht einen Fehlgriff klein, sicherer macht ihn nur eins',
+          'Was schützt: Verstehen, was du kaufst, vor dem ersten Euro. Mein Wendepunkt kam ohne neues Geld, ich hab Schritt für Schritt verstanden, was ich kaufe. Daraus wurde ein einfaches, langfristiges System',
+          'Dein Test, drei Fragen vor dem ersten Kauf: Kann ich in einem Satz sagen, was ich kaufe? Darf das Geld lange liegen, auch bei minus der Hälfte? Sind es höchstens 5 Prozent meines Vermögens?',
+          'Merkzettel, bevor du anfängst: Viel Geld schützt null, es macht Fehlgriffe teurer; höchstens 5 Prozent deines Vermögens, laut Verbraucherzentrale; nur Geld, auf das du notfalls verzichten kannst; erst verstehen, dann kaufen. Speichere dir das für deinen ersten Kauf'],
+    caption='''Ich dachte, mit mehr Geld wird der Einstieg sicherer. Dann waren 70.000 $ weg.
+
+Der Mythos: Für den Einstieg in Krypto brauchst du viel Geld.
+
+Ich weiß, wie es dir geht. Du willst warten, bis genug auf dem Konto liegt. Damit es sich lohnt. Damit es nach etwas aussieht.
+
+Mein Lehrgeld:
+– 70.000 $ hab ich durch eine gefälschte Wallet-App verloren.
+– Geladen hab ich sie, weil sie echt aussah.
+– Die Summe hat mich null geschützt. Sie hat den Fehlgriff nur teurer gemacht.
+
+Der Beleg:
+– Die Verbraucherzentrale nennt für Krypto eine Obergrenze: höchstens 5 % des Vermögens, und nur Geld, auf das man notfalls verzichten kann (Quelle: Verbraucherzentrale, „Bitcoin: Vom alternativen Zahlungsmittel zum Spekulationsobjekt“, Stand 26.01.2026).
+
+Die Wahrheit:
+– Die Summe entscheidet nur, wie teuer ein Fehlgriff wird.
+– Ein kleiner Betrag macht einen Fehlgriff klein.
+– Sicherer macht ihn nur eins: verstehen, was du kaufst. Vor dem ersten Euro.
+
+Mein Wendepunkt kam ohne neues Geld. Ich hab Schritt für Schritt verstanden, was ich kaufe. Daraus wurde ein einfaches, langfristiges System.
+
+Dein Test, drei Fragen vor dem ersten Kauf:
+1. Kann ich in einem Satz sagen, was ich kaufe?
+2. Darf das Geld lange liegen, auch bei minus der Hälfte?
+3. Sind es höchstens 5 % meines Vermögens?
+
+Dein Merkzettel:
+– Viel Geld schützt null. Es macht Fehlgriffe teurer.
+– Höchstens 5 % deines Vermögens, laut Verbraucherzentrale.
+– Nur Geld, auf das du notfalls verzichten kannst.
+– Erst verstehen, dann kaufen.
+
+Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.
+
+Keine Anbieter-Empfehlung, keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin an einer Börse kaufen will und sich vor Betrug und teuren Fehlgriffen schützen möchte.
+
+Hast du mit dem Einstieg gewartet, weil du dachtest, du brauchst mehr Geld? Schreib Ja oder Nein in die Kommentare.
+
+Speichere dir das für deinen ersten Kauf.
+
+''' + TAGS)
+
 if __name__ == '__main__':
     which = sys.argv[1:] or list(POSTS)
     allpng = {}
