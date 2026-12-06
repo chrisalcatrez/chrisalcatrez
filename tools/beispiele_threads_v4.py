@@ -730,7 +730,7 @@ Ein Coin muss zuerst überleben, bevor er steigen kann.
 
 Was zählt für dich mehr, die Kurschance oder dass es den Coin in fünf Jahren gibt?"""),
 
- dict(thema='Bitcoin oder Altcoins? (3,7 Mio. tote Coins laut CoinGecko, Memecoin)', feld='Einstieg', var='Story', frei_ab='2026-11-10', verwendet=None,
+ dict(thema='Bitcoin oder Altcoins? (3,7 Mio. tote Coins laut CoinGecko, Memecoin)', feld='Einstieg', var='Story', frei_ab='2026-11-10', verwendet='13.12.2026',
       text="""Ein Memecoin, null Erklärung, ein Minus. Mein ganzer Altcoin-Ausflug.
 
 Gekauft hab ich ihn aus dem Chat heraus. Bitcoin konnte ich wenigstens in zwei Sätzen erklären. Den Memecoin nie, beim Kauf so wenig wie beim Absturz.
@@ -1069,7 +1069,7 @@ Wer am Telefon einen Weg zu deinem Geld sucht, hat ihn schon.
 
 Welchen Satz hat ein Anrufer bei dir zuletzt versucht?"""),
 
- dict(thema='Mt. Gox: größte Börse, rund 850.000 Bitcoin weg 2014, Rückzahlungen ab 5. Juli 2024 (Quelle The Block, 18.07.2024)', feld='Sicherheit', var='These', frei_ab='2026-12-10', verwendet=None,
+ dict(thema='Mt. Gox: größte Börse, rund 850.000 Bitcoin weg 2014, Rückzahlungen ab 5. Juli 2024 (Quelle The Block, 18.07.2024)', feld='Sicherheit', var='These', frei_ab='2026-12-10', verwendet='13.12.2026',
       text="""Die größte Börse der Welt war zehn Jahre lang eine Warteschlange.
 
 Mt. Gox, Anfang 2013 über 70 % aller Bitcoin-Transaktionen. Februar 2014 Insolvenz, rund 850.000 Bitcoin fehlten. Erste Rückzahlung am 5. Juli 2024 (Quelle: The Block, 18.07.2024).
